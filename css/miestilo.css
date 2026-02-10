@@ -1,0 +1,131 @@
+.icon-lg {
+    font-size: 50px;
+    color: #198754;
+}
+
+#topbar{
+    background-color: #09947d;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#topbar span{
+    color: white;
+    font-weight: bold;
+}
+
+.icon-blanco{
+    color: white;
+}
+
+.ml-10{
+    margin-left: 10px;
+}
+
+#hero{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: #09947809;
+}
+
+.img-redonda{
+    border-radius: 20px;
+}
+
+#servicios-iconos{
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+}
+
+.icono-servicios{
+    background-color: #09947831;
+    padding: 20px;
+    font-size: 50px;
+    color: #198754;
+     border-radius: 55px;
+}
+
+.titulo-about{
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+.numeros{
+    font-size: 60px;
+    color: #198754;
+    font-weight: lighter;
+}
+
+.letras-gris{
+    color: #444444;
+    text-transform: uppercase;
+}
+
+#newsletter{
+    background-color: #09947809;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+.footer {
+   
+    font-size: 14px;
+    padding-bottom: 50px;
+    position: relative;
+}
+
+.light-background {
+    --background-color: #f7fbfa;
+    --surface-color: #ffffff;
+}
+
+@media (width <= 1200px){
+  
+
+    .titulo-hero{
+        font-size: 30px;
+        font-weight: bold;
+        color: brown;
+    }
+}
+
+@keyframes cambiarcolor {
+    0% { color: #198754; }
+    50% { color: #091294; }
+    100% { color: #873819; }
+    
+}
+
+.titulocambiacolor{
+    
+    animation-name: cambiarcolor;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+
+#hero2{
+    padding-top: 150px;
+    padding-bottom: 150px;
+    background-image: url('../img/home-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+
+
+}
+
+#hero2 h1{
+    font-size: 100px;
+    font-weight: bold;
+    color: white;
+}
+#hero2 p{
+    font-size: 20px;
+    color: white
+}
+
+#mc_embed_shell {
+    align-items: center;
+}
